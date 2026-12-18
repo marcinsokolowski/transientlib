@@ -34,7 +34,7 @@
 #ifndef _SAT_LIB_DEFS_H__
 #define _SAT_LIB_DEFS_H__
 
-#define SAT_NUMBER 20000
+#define SAT_NUMBER 100000
 #define SAT_VISIBLE 'V'
 #define SAT_INSUNLIGHT 'D'
 #define SAT_INECLIPSE 'N'
